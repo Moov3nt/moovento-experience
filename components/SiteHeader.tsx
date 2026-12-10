@@ -12,7 +12,7 @@ const navigation = [
   { label: "Visione", href: "/visione" },
   { label: "Perché esistiamo", href: "/perche-esistiamo" },
   { label: "Ambiti", href: "/ambiti" },
-  { label: "Contatti", href: "/#contatti" },
+  { label: "Collaborazioni", href: "/#contatti" },
 ];
 
 export default function SiteHeader() {
@@ -121,8 +121,8 @@ export default function SiteHeader() {
           <span className="text-lg font-medium tracking-[0.08em]">
             REVEALUE
           </span>
-          <span className="text-[8px] font-medium tracking-[0.28em] text-revealue-mineral max-[359px]:hidden sm:text-[9px]">
-            EVENT INTELLIGENCE
+          <span className="text-[8px] font-medium tracking-[0.28em] text-revealue-mineral max-sm:hidden sm:text-[9px]">
+            INTELLIGENCE &amp; VALUE GOVERNANCE
           </span>
         </Link>
 
@@ -192,7 +192,7 @@ export default function SiteHeader() {
           </nav>
 
           <p className="mt-auto text-[10px] uppercase tracking-[0.35em] text-neutral-600">
-            REVEALUE · EVENT INTELLIGENCE
+            REVEALUE · INTELLIGENCE &amp; VALUE GOVERNANCE
           </p>
         </div>
       )}

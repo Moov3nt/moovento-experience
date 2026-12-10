@@ -5,7 +5,7 @@ import EmergenceFoundation from "./EmergenceFoundation";
 export const metadata: Metadata = {
   title: "Perché esistiamo",
   description:
-    "REVEALUE nasce per comprendere relazioni, dipendenze e influenze, trasformando ciò che accade in decisioni responsabili, azioni coordinate e apprendimento.",
+    "REVEALUE nasce per far emergere il valore che resta invisibile nella complessità: relazioni, dipendenze e influenze che orientano decisioni responsabili e apprendimento.",
   alternates: {
     canonical: "/perche-esistiamo",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     siteName: "REVEALUE",
     title: "Perché esistiamo",
     description:
-      "REVEALUE nasce per comprendere relazioni, dipendenze e influenze, trasformando ciò che accade in decisioni responsabili, azioni coordinate e apprendimento.",
+      "REVEALUE nasce per far emergere il valore che resta invisibile nella complessità: relazioni, dipendenze e influenze che orientano decisioni responsabili e apprendimento.",
     images: [
       {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Event Intelligence",
+        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
       },
     ],
   },
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Perché esistiamo",
     description:
-      "REVEALUE nasce per comprendere relazioni, dipendenze e influenze, trasformando ciò che accade in decisioni responsabili, azioni coordinate e apprendimento.",
+      "REVEALUE nasce per far emergere il valore che resta invisibile nella complessità: relazioni, dipendenze e influenze che orientano decisioni responsabili e apprendimento.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Event Intelligence",
+      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
     },
   },
 };

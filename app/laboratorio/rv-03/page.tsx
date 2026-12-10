@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Event Intelligence",
+        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
       },
     ],
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
       "Scenario sintetico controllato: input modellati, output derivati e impatto reale sconosciuto.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Event Intelligence",
+      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
     },
   },
 };

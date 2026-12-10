@@ -23,12 +23,12 @@ export const metadata: Metadata = {
   applicationName: "REVEALUE",
 
   title: {
-    default: "REVEALUE | Event intelligence",
+    default: "REVEALUE | Intelligence & Value Governance",
     template: "%s | REVEALUE",
   },
 
   description:
-    "REVEALUE collega evidenze, interpretazione, decisioni governate, interventi ed effetti osservati per migliorare le decisioni nella mobilità dei grandi eventi e valutare il valore generato.",
+    "REVEALUE aiuta le organizzazioni a comprendere sistemi complessi, esplorare opportunità e governare le proprie scelte. Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi; cerchiamo organizzazioni con cui sviluppare progetti pilota.",
 
   alternates: {
     canonical: "/",
@@ -39,27 +39,27 @@ export const metadata: Metadata = {
     locale: "it_IT",
     url: "/",
     siteName: "REVEALUE",
-    title: "REVEALUE | Event intelligence",
+    title: "REVEALUE | Intelligence & Value Governance",
     description:
-      "Event intelligence per la mobilità dei grandi eventi: evidenze, decisioni governate, interventi ed effetti osservati in un percorso tracciabile.",
+      "Intelligence & Value Governance: dalle relazioni tra conoscenza, persone, risorse e decisioni alle scelte governate. Primi ambiti: eventi e mobilità urbana. Aperti a progetti pilota.",
     images: [
       {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Event Intelligence",
+        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "REVEALUE | Event intelligence",
+    title: "REVEALUE | Intelligence & Value Governance",
     description:
-      "Event intelligence per la mobilità dei grandi eventi: evidenze, decisioni governate, interventi ed effetti osservati in un percorso tracciabile.",
+      "Intelligence & Value Governance: dalle relazioni tra conoscenza, persone, risorse e decisioni alle scelte governate. Primi ambiti: eventi e mobilità urbana. Aperti a progetti pilota.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Event Intelligence",
+      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
     },
   },
 

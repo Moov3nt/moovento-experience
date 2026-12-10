@@ -5,7 +5,7 @@ import VisionEssay from "./VisionEssay";
 export const metadata: Metadata = {
   title: "Visione",
   description:
-    "REVEALUE legge come evolvono le relazioni tra persone, servizi, infrastrutture, eventi e mobilità, trasformando la comprensione in azione responsabile.",
+    "Il valore emerge dalle relazioni. REVEALUE le rende leggibili per comprendere sistemi complessi, esplorare opportunità e governare le scelte con responsabilità.",
   alternates: {
     canonical: "/visione",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     siteName: "REVEALUE",
     title: "Visione",
     description:
-      "REVEALUE legge come evolvono le relazioni tra persone, servizi, infrastrutture, eventi e mobilità, trasformando la comprensione in azione responsabile.",
+      "Il valore emerge dalle relazioni. REVEALUE le rende leggibili per comprendere sistemi complessi, esplorare opportunità e governare le scelte con responsabilità.",
     images: [
       {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Event Intelligence",
+        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
       },
     ],
   },
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Visione",
     description:
-      "REVEALUE legge come evolvono le relazioni tra persone, servizi, infrastrutture, eventi e mobilità, trasformando la comprensione in azione responsabile.",
+      "Il valore emerge dalle relazioni. REVEALUE le rende leggibili per comprendere sistemi complessi, esplorare opportunità e governare le scelte con responsabilità.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Event Intelligence",
+      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
     },
   },
 };

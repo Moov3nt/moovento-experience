@@ -140,7 +140,7 @@ export default function VisionEssay() {
             </p>
 
             <p className="mt-12 max-w-[38rem] text-lg leading-[1.7] text-revealue-mineral sm:text-xl">
-              REVEALUE è un sistema di event intelligence che legge
+              REVEALUE è una piattaforma di intelligence e governo delle decisioni che legge
               l’evoluzione di contesti, interventi, effetti ed evidenze per
               sostenere decisioni più fondate.
             </p>

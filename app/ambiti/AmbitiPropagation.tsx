@@ -248,7 +248,7 @@ export default function AmbitiPropagation() {
                 La prima profondità non definisce l’intero sistema.
               </p>
               <p className="mt-12 max-w-[38rem] text-xl font-light leading-[1.65] text-revealue-mineral sm:text-2xl">
-                La mobilità è il primo contesto concreto. Gli output di RV-03
+                Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi; la mobilità è il contesto con cui oggi abbiamo costruito il caso RV-03. Gli output di RV-03
                 restano derivati da uno scenario modellato; altri contesti
                 diventano credibili solo quando fonti, responsabilità ed
                 evidenze possono essere qualificate.
@@ -258,7 +258,7 @@ export default function AmbitiPropagation() {
                 className="group mt-16 inline-flex min-h-12 items-center gap-5 py-2 text-sm font-medium uppercase tracking-[0.24em] text-revealue-ivory outline-none transition-colors duration-300 hover:text-white focus-visible:ring-2 focus-visible:ring-revealue-copper focus-visible:ring-offset-4 focus-visible:ring-offset-[#080a0b] motion-reduce:transition-none"
               >
                 <span className="border-b border-white/35 pb-1 transition-colors duration-300 group-hover:border-revealue-ivory group-focus-visible:border-revealue-ivory motion-reduce:transition-none">
-                  Parliamo del tuo prossimo evento
+                  Cerchiamo organizzazioni per un pilot
                 </span>
                 <span
                   className="h-px w-12 bg-revealue-mineral/60"

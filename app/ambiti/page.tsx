@@ -5,7 +5,7 @@ import AmbitiPropagation from "./AmbitiPropagation";
 export const metadata: Metadata = {
   title: "Ambiti",
   description:
-    "REVEALUE rende leggibili le relazioni nei sistemi complessi e collega decisioni, azioni e risultati.",
+    "Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi di REVEALUE: relazioni, decisioni governate e risultati osservati restano collegati, con i limiti dell'evidenza dichiarati.",
   alternates: {
     canonical: "/ambiti",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     siteName: "REVEALUE",
     title: "Ambiti",
     description:
-      "REVEALUE rende leggibili le relazioni nei sistemi complessi e collega decisioni, azioni e risultati.",
+      "Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi di REVEALUE: relazioni, decisioni governate e risultati osservati restano collegati, con i limiti dell'evidenza dichiarati.",
     images: [
       {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Event Intelligence",
+        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
       },
     ],
   },
@@ -30,10 +30,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ambiti",
     description:
-      "REVEALUE rende leggibili le relazioni nei sistemi complessi e collega decisioni, azioni e risultati.",
+      "Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi di REVEALUE: relazioni, decisioni governate e risultati osservati restano collegati, con i limiti dell'evidenza dichiarati.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Event Intelligence",
+      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
     },
   },
 };
