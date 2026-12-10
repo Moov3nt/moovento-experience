@@ -1,0 +1,12 @@
+REVEALUE — Recupero fonti originali del marchio
+
+Origine: REVEALUE_Identity_and_Visual_Language_System_1.1.docx, immagini incorporate word/media/image1.png–image4.png, estratte byte per byte senza modifiche.
+
+- REVEALUE-M2-master-mark-original.png: simbolo M2 positivo, 1200 x 1200, fondo incorporato, raster; non SVG né trasparente.
+- REVEALUE-O2-micro-mark-study.png: tavola comparativa O1/O2/O3, non file favicon pronto.
+- REVEALUE-lockup-study-01.png: tavola Institutional A / Compact B / Signature C, non export finale A2; il documento prescrive A2 (M2 +6% rispetto allo studio A). Il descriptor storico è Event Intelligence.
+- REVEALUE-palette-C-study.png: tavola di riferimento cromatico e applicazioni, non file di logo negativo pronto.
+
+Master Mark M2 >=24 px; Micro Mark O2 16–23 px. A2 lockup istituzionale. Non ricostruire il wordmark da font sostitutivi, non usare favicon come master, non trattare le tavole come asset finali. I master vettoriali e le varianti autonome positiva/negativa non sono stati recuperati. Il simbolo SVG della piattaforma non è stato verificato rispetto a M2. Nessun font distribuito.
+
+Il PNG M2 è utilizzabile come riferimento/asset raster sul suo fondo originale (verificare scala e margini); non sostituisce il lockup istituzionale. Per Open Graph, in assenza di A2 finale, proporre composizione editoriale con M2 raster e nome come testo distinto, da approvare; non chiamarla lockup A2.

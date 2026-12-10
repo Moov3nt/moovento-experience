@@ -118,7 +118,7 @@ export default function OperationalProof() {
               href="/laboratorio/rv-03"
               className="group inline-flex min-h-12 items-center gap-4 border-b-2 border-revealue-copper py-3 text-sm font-medium uppercase tracking-[0.2em] text-revealue-ivory transition-colors hover:border-revealue-ivory hover:text-white focus-visible:rounded-sm focus-visible:border-revealue-ivory focus-visible:bg-revealue-copper/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-revealue-copper motion-reduce:transition-none"
             >
-              Esplora il caso RV-03
+              Esplora il caso di laboratorio RV-03
               <span
                 aria-hidden="true"
                 className="transition-transform group-hover:translate-x-1 group-focus-visible:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none"

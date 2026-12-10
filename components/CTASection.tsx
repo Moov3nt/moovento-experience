@@ -43,7 +43,28 @@ export default function CTASection() {
           </h2>
 
           <p className="mt-12 max-w-[32rem] text-[clamp(1.0625rem,1.45vw,1.25rem)] font-light leading-relaxed text-revealue-mineral sm:mt-14">
-            Siamo alla ricerca di organizzazioni disponibili a sviluppare progetti pilota, a partire dai dati e dalle responsabilità di un caso reale. Un pilot definisce insieme obiettivi, limiti e criteri di osservazione, senza anticiparne i risultati. REVEALUE non è ancora qualificato per operazioni reali.
+            Se la tua organizzazione vuole esplorare opportunità concrete e
+            verificarne il potenziale, costruiamo insieme un progetto pilota.
+          </p>
+
+          <ul
+            aria-label="Che cosa definiamo insieme"
+            className="mt-10 max-w-[32rem] space-y-3 text-base leading-relaxed text-revealue-ivory/80"
+          >
+            <li className="border-t border-revealue-mineral/25 pt-3">
+              Il caso e le fonti di dati
+            </li>
+            <li className="border-t border-revealue-mineral/25 pt-3">
+              Le responsabilità di chi decide e di chi agisce
+            </li>
+            <li className="border-t border-revealue-mineral/25 pt-3">
+              I criteri di osservazione e i limiti dell’esperimento
+            </li>
+          </ul>
+
+          <p className="mt-10 max-w-[32rem] text-sm leading-relaxed text-revealue-mineral">
+            REVEALUE è in fase di qualificazione applicativa, e i pilot servono
+            anche a questo. Non anticipiamo risultati.
           </p>
 
           <a

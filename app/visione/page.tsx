@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+        alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "Il valore emerge dalle relazioni. REVEALUE le rende leggibili per comprendere sistemi complessi, esplorare opportunità e governare le scelte con responsabilità.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+      alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
     },
   },
 };

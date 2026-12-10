@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+        alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "Eventi sportivi, grandi eventi e mobilità urbana sono i primi ambiti applicativi di REVEALUE: relazioni, decisioni governate e risultati osservati restano collegati, con i limiti dell'evidenza dichiarati.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+      alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
     },
   },
 };

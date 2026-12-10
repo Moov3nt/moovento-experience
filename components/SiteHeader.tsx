@@ -10,8 +10,10 @@ const focusClass =
 
 const navigation = [
   { label: "Visione", href: "/visione" },
-  { label: "Perché esistiamo", href: "/perche-esistiamo" },
+  { label: "Capacità", href: "/capacita" },
+  { label: "Ecosistema", href: "/ecosistema" },
   { label: "Ambiti", href: "/ambiti" },
+  { label: "Perché esistiamo", href: "/perche-esistiamo" },
   { label: "Collaborazioni", href: "/#contatti" },
 ];
 
@@ -25,7 +27,7 @@ export default function SiteHeader() {
 
   useEffect(() => {
     const closeForNavigation = () => setMenuOpen(false);
-    const desktopQuery = window.matchMedia("(min-width: 64rem)");
+    const desktopQuery = window.matchMedia("(min-width: 80rem)");
     const closeForDesktop = (event: MediaQueryListEvent) => {
       if (event.matches) setMenuOpen(false);
     };
@@ -127,7 +129,7 @@ export default function SiteHeader() {
         </Link>
 
         <nav
-          className="hidden items-center gap-8 lg:flex"
+          className="hidden items-center gap-8 xl:flex"
           aria-label="Navigazione principale"
         >
           {navigation.map((item) => (
@@ -149,7 +151,7 @@ export default function SiteHeader() {
         <button
           ref={triggerRef}
           type="button"
-          className={`relative z-50 inline-flex min-h-11 min-w-11 items-center justify-center text-[10px] uppercase tracking-[0.35em] text-neutral-300 transition-colors hover:text-white motion-reduce:transition-none lg:hidden ${focusClass}`}
+          className={`relative z-50 inline-flex min-h-11 min-w-11 items-center justify-center text-[10px] uppercase tracking-[0.35em] text-neutral-300 transition-colors hover:text-white motion-reduce:transition-none xl:hidden ${focusClass}`}
           aria-label={menuOpen ? "Chiudi menu" : "Apri menu"}
           aria-expanded={menuOpen}
           aria-controls={mobileNavigationId}

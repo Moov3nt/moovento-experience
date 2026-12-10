@@ -8,6 +8,26 @@
 - Scope: canonical visitor journey
 - Constraint: narrative architecture only; no implementation, UI, or component specification
 
+## Decision record — repositioning (CR-01B, CR-02)
+
+Date: 2026-12-10. This record supersedes parts of the text below; the text below is kept so the earlier reasoning stays readable.
+
+### What changed
+- **Name.** The product is REVEALUE. The name "Moovento" in this document is historical and is read as REVEALUE.
+- **Positioning.** *REVEALUE — Intelligence & Value Governance. Making the invisible valuable.* "Event Intelligence" remains a pertinent description of an application area, but no longer describes the whole product. First application areas: sports events, large events and urban mobility.
+- **Homepage Hero (protected anchor, now revised).** Earlier: the Hero was protected with the meaning "Moovento makes invisible value visible", with the headline *Comprendere l'insieme. / Far emergere ciò che conta.* Now: *Il valore non è sempre dove lo cerchiamo. / Emerge dalle relazioni.* followed by the approved accompanying text. The meaning is carried forward (invisible value, emerging from relationships) and the anchor is not dropped: the new wording states the same promise in terms of value and relations, and no longer ties it to a single sector.
+- **Homepage CTA.** Earlier: "decisions remain human" and an invitation to observe the visitor's event. Now: a search for organisations for pilot projects, with the application-qualification stage declared. "Decisions remain human" is preserved in the Action and Governance copy.
+- **Navigation.** Added Capacità and Ecosistema; Contatti became Collaborazioni (same anchor).
+
+### What did not change
+Sequence System / Relevance / Action / Effect / Experience; the RV-03 case and its MODELLED / DERIVED / UNKNOWN distinctions; the Visione essay; the five scenes of Perché esistiamo; Ambiti structure; the rule that no economic, operational or ESG benefit is stated as demonstrated.
+
+### Section classification updates
+- Homepage Hero: from "Remains unchanged" to **Revised by decision** (see above).
+- Homepage CTA: **Revised by decision**.
+- New: **/capacita** (seven dimensions in three areas, multidimensional value, Intelligence Lens), **/ecosistema** (REVEALUE, RUNVALUE, HELEKH), and a Lens call-out on the homepage.
+- Orphan components listed in the CR-01 report are still unremoved.
+
 ## Purpose
 
 This document defines the canonical visitor journey for the Moovento Experience website. It aligns the existing relational-system narrative with the current Moovento platform: Operational Governance, Operational Workspace, Deterministic Operational Showcase, Event Evolution, opportunity lifecycle, mission lifecycle, and outcome recording.

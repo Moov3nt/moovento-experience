@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         url: "/revealue-social.png",
         width: 1200,
         height: 630,
-        alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+        alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
       "Intelligence & Value Governance: dalle relazioni tra conoscenza, persone, risorse e decisioni alle scelte governate. Primi ambiti: eventi e mobilità urbana. Aperti a progetti pilota.",
     images: {
       url: "/revealue-social.png",
-      alt: "REVEALUE — Rendere visibile il valore che un evento genera",
+      alt: "REVEALUE — Making the invisible valuable. Intelligence & Value Governance",
     },
   },
 
