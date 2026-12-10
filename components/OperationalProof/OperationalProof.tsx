@@ -71,8 +71,8 @@ export default function OperationalProof() {
                 <dd>1</dd>
               </div>
               <div className="flex items-baseline justify-between gap-5 border-t border-revealue-mineral/20 pt-4">
-                <dt>KPI proiettati, sola lettura</dt>
-                <dd>4</dd>
+                <dt>Variazioni in sola lettura</dt>
+                <dd>2</dd>
               </div>
             </dl>
           </div>
@@ -100,7 +100,7 @@ export default function OperationalProof() {
                   </span>
                 </p>
                 <p className="mt-6 text-base leading-relaxed text-revealue-ivory/70">
-                  {outcome.delta} · DERIVED: {outcome.directionLabel}
+                  {outcome.delta} · DERIVED: variazione descrittiva
                 </p>
               </article>
             ))}

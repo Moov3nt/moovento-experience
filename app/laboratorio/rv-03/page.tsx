@@ -224,7 +224,7 @@ export default function Rv03CasePage() {
               id="rv03-outcomes-title"
               className="max-w-[19ch] text-[clamp(2.25rem,4.5vw,4.75rem)] font-light leading-[1.03] tracking-[-0.045em]"
             >
-              Un esito avverso e uno favorevole, nello stesso scenario.
+              Due variazioni modellate nello stesso scenario.
             </h2>
             <div className="mt-14 grid min-w-0 gap-10 xl:grid-cols-2">
               {caseStudy.outcomes.map((outcome) => (
@@ -244,7 +244,7 @@ export default function Rv03CasePage() {
                     </span>
                   </p>
                   <p className="mt-6 text-base leading-relaxed text-revealue-ivory/70">
-                    {outcome.delta} · DERIVED: {outcome.directionLabel}.
+                    {outcome.delta} · DERIVED: variazione descrittiva, senza giudizio sulla direzione.
                   </p>
                 </article>
               ))}
@@ -258,11 +258,11 @@ export default function Rv03CasePage() {
           </div>
           <div className="lg:col-span-7 lg:col-start-5">
             <h2 id="rv03-kpi-title" className="text-3xl font-light tracking-[-0.035em] sm:text-4xl">
-              Quattro risultati in sola lettura.
+              Due variazioni in sola lettura.
             </h2>
             <p className="mt-8 max-w-[42rem] text-lg leading-relaxed text-revealue-mineral">
-              La proiezione in sola lettura restituisce due risultati per il
-              parcheggio e due per il traffico. Il conteggio delle ricevute KPI
+              La proiezione in sola lettura restituisce la variazione descrittiva del
+              parcheggio e quella del traffico. Il conteggio delle ricevute KPI
               persistite è {caseStudy.durableKpiExecutionReceipts}.
             </p>
             <dl className="mt-12 grid gap-8 sm:grid-cols-2">
@@ -300,7 +300,7 @@ export default function Rv03CasePage() {
                 </p>
                 {caseStudy.projectedKpis.results.map((kpi) => (
                   <p key={`${kpi.id}-evidence`} className="break-all font-mono text-xs">
-                    {kpi.id}: {kpi.expectedEffectId} · {kpi.observedEffectId}
+                    {kpi.id}: {kpi.observedEffectId}
                   </p>
                 ))}
               </div>
@@ -328,6 +328,22 @@ export default function Rv03CasePage() {
                   <li key={item} className="border-t border-revealue-mineral/25 pt-4">{item}</li>
                 ))}
               </ul>
+            </div>
+          </div>
+        </section>
+
+        <section className={sectionClass} aria-labelledby="rv03-method-title">
+          <div className="lg:col-span-3">
+            <p className={sectionLabelClass}>H · {caseStudy.methodologicalNote.title}</p>
+          </div>
+          <div className="lg:col-span-7 lg:col-start-5">
+            <h2 id="rv03-method-title" className="sr-only">
+              {caseStudy.methodologicalNote.title}
+            </h2>
+            <div className="space-y-6 text-base leading-relaxed text-revealue-mineral">
+              {caseStudy.methodologicalNote.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
             </div>
           </div>
         </section>

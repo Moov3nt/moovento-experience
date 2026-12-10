@@ -20,8 +20,6 @@ export type DerivedOutcome = Readonly<{
   initial: string;
   final: string;
   delta: string;
-  direction: "adverse" | "favorable";
-  directionLabel: string;
 }>;
 
 export type ProjectedKpi = Readonly<{
@@ -31,7 +29,6 @@ export type ProjectedKpi = Readonly<{
   definitionIdentity: string;
   definition: string;
   result: string;
-  expectedEffectId: string;
   observedEffectId: string;
 }>;
 
@@ -60,11 +57,15 @@ export type OperationalProofProjection = Readonly<{
   }>;
   outcomes: readonly DerivedOutcome[];
   projectedKpis: Readonly<{
-    count: 4;
+    count: 2;
     mode: "read-only";
     results: readonly ProjectedKpi[];
   }>;
   durableKpiExecutionReceipts: 0;
+  methodologicalNote: Readonly<{
+    title: string;
+    paragraphs: readonly string[];
+  }>;
   demonstrates: readonly string[];
   doesNotDemonstrate: readonly string[];
 }>;
@@ -141,8 +142,6 @@ export const OPERATIONAL_PROOF = Object.freeze({
       initial: "96%",
       final: "98%",
       delta: "+2 punti percentuali",
-      direction: "adverse",
-      directionLabel: "Direzione attesa non realizzata",
     },
     {
       id: "traffic",
@@ -151,27 +150,12 @@ export const OPERATIONAL_PROOF = Object.freeze({
       initial: "0,40",
       final: "0,60",
       delta: "+0,20",
-      direction: "favorable",
-      directionLabel: "Direzione attesa realizzata",
     },
   ],
   projectedKpis: {
-    count: 4,
+    count: 2,
     mode: "read-only",
     results: [
-      {
-        id: "parking-direction",
-        dimension: "Parcheggi",
-        label: "Realizzazione della direzione attesa",
-        definitionIdentity: "expected-direction-realization/definition-v1",
-        definition:
-          "Classifica se l’output derivato segue la direzione attesa per l’effetto sul parcheggio.",
-        result: "direction-not-realized",
-        expectedEffectId:
-          "expected-effect:423ad2d9c166b98d9600527a2a10d2bf10aaa137e28b39f01bef47c1795c72ab",
-        observedEffectId:
-          "system-observed-effect:16018e28ee44729e581cfdaf70b3c28603441e9ad0f8e9595383a18f948424cf",
-      },
       {
         id: "parking-change",
         dimension: "Parcheggi",
@@ -180,23 +164,8 @@ export const OPERATIONAL_PROOF = Object.freeze({
         definition:
           "Calcola la variazione descrittiva tra occupazione iniziale e finale.",
         result: "+0,020000000000000018 ratio",
-        expectedEffectId:
-          "expected-effect:423ad2d9c166b98d9600527a2a10d2bf10aaa137e28b39f01bef47c1795c72ab",
         observedEffectId:
           "system-observed-effect:16018e28ee44729e581cfdaf70b3c28603441e9ad0f8e9595383a18f948424cf",
-      },
-      {
-        id: "traffic-direction",
-        dimension: "Traffico",
-        label: "Realizzazione della direzione attesa",
-        definitionIdentity: "expected-direction-realization/definition-v1",
-        definition:
-          "Classifica se l’output derivato segue la direzione attesa per l’effetto sul traffico.",
-        result: "direction-realized",
-        expectedEffectId:
-          "expected-effect:5d09f86b2383d6f4370513b0bec0ad8e309a42d2a2601d40afae236559dbf133",
-        observedEffectId:
-          "system-observed-effect:45c8fcec6e162ec57b41e1bb7fa7acbfbd5f55e6af5c74aefd04838d419e5d91",
       },
       {
         id: "traffic-change",
@@ -206,23 +175,30 @@ export const OPERATIONAL_PROOF = Object.freeze({
         definition:
           "Calcola la variazione descrittiva tra rapporto di velocità iniziale e finale.",
         result: "+0,19999999999999996 ratio",
-        expectedEffectId:
-          "expected-effect:5d09f86b2383d6f4370513b0bec0ad8e309a42d2a2601d40afae236559dbf133",
         observedEffectId:
           "system-observed-effect:45c8fcec6e162ec57b41e1bb7fa7acbfbd5f55e6af5c74aefd04838d419e5d91",
       },
     ],
   },
   durableKpiExecutionReceipts: 0,
+  methodologicalNote: {
+    title: "Nota metodologica",
+    paragraphs: [
+      "L’esecuzione di RV-02, su cui si basa RV-03, è stata registrata il 26 ottobre 2026. I valori di partenza e finali sono modellati e restano quelli originali; non sono stati modificati.",
+      "Dopo quella esecuzione i criteri con cui il sistema attribuisce un effetto atteso a un’azione sono stati rivisti: una direzione d’effetto non viene più assegnata se non esiste una base specifica per quell’azione. Le valutazioni «direzione attesa realizzata o non realizzata» e i valori qualitativi che ne derivavano non rispettano questo criterio e non fanno più parte di questa comunicazione.",
+      "Restano le variazioni descrittive tra valore iniziale e finale, i collegamenti tra alternative, Decisione e Missione e i limiti dichiarati. Nessuna di queste variazioni è una previsione né un risultato sul campo.",
+    ],
+  },
   demonstrates: [
     "Due azioni candidate possono essere considerate prima di una Decisione governata.",
     "La Decisione selezionata può restare collegata a una Missione e a output derivati.",
-    "Esiti di direzione diversa possono essere letti insieme senza ridurli a un unico risultato positivo.",
+    "Due misure modellate possono variare in modi diversi nello stesso scenario e vanno lette insieme, senza ridurle a un unico risultato positivo.",
   ],
   doesNotDemonstrate: [
     "Un impiego operativo presso un organizzatore reale.",
     "Un nesso causale verificato tra Decisione, Missione ed effetti.",
     "Benefici economici, ROI o risultati ESG verificati.",
+    "Una previsione di effetto: la direzione di un’azione non è stabilita in assenza di una base specifica.",
     "Ricevute durevoli di esecuzione KPI o Learning automatico.",
     "Prontezza operativa per un ambiente di produzione.",
   ],

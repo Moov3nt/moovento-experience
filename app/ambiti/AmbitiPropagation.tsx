@@ -75,7 +75,7 @@ function DerivedTerritory() {
             </span>
           </dd>
           <p className="mt-5 text-sm leading-relaxed text-revealue-mineral">
-            DERIVED · {outcome.delta} · {outcome.directionLabel}
+            DERIVED · {outcome.delta} · variazione descrittiva
           </p>
         </div>
       ))}

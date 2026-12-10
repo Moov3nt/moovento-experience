@@ -84,7 +84,7 @@ export const AMBITI_MODEL = Object.freeze({
       label: "Dimostrato nello scenario controllato",
       evidenceKind: "derived",
       statement:
-        "Input modellati, due alternative, una Decisione governata, una Missione e output derivati con esiti di direzione diversa.",
+        "Input modellati, due alternative, una Decisione governata, una Missione e output derivati come variazioni modellate.",
     },
     {
       maturity: "architecturally-supported",

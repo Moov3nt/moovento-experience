@@ -101,7 +101,7 @@ const areas: readonly Area[] = [
         name: "Decision Memory",
         activity: "Ricostruire una decisione",
         benefit:
-          "Di ogni decisione resta l’origine: quali alternative esistevano, che cosa era atteso, chi ha deciso. Si può ricostruire la storia anche dopo.",
+          "Di ogni decisione resta l’origine: quali alternative esistevano, quali ipotesi erano dichiarate, chi ha deciso. Si può ricostruire la storia anche dopo.",
         stage: "Consultazione e ricostruzione delle decisioni.",
         limit: "Provenienza strutturata, in un ambiente di laboratorio.",
       },
@@ -109,7 +109,7 @@ const areas: readonly Area[] = [
         name: "Learning",
         activity: "Imparare dai risultati",
         benefit:
-          "Conservare la conoscenza e confrontare ciò che era atteso con ciò che viene osservato, per scegliere meglio la volta successiva.",
+          "Conservare la conoscenza e confrontare le ipotesi dichiarate con ciò che viene osservato, per scegliere meglio la volta successiva.",
         stage: "Meccanismi dimostrati in laboratorio.",
         limit:
           "Un apprendimento operativo richiede osservazioni reali e non è ancora stabilito.",
