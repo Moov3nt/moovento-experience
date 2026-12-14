@@ -33,410 +33,170 @@ export default function HelekhPrivacyPage() {
 
           <div className="mt-10 space-y-5 text-base leading-8 text-revealue-mineral sm:mt-12 sm:text-lg">
             <p className="text-sm font-medium text-revealue-ivory">
-              Ultimo aggiornamento: 7 ottobre 2026
+              {"Ultimo aggiornamento: 14 dicembre 2026"}
             </p>
-            <p>
-              La presente informativa descrive come l’applicazione HELEKH
-              tratta i dati durante il suo utilizzo.
-            </p>
-            <p>
-              HELEKH è un’applicazione dedicata alla pianificazione e alla
-              gestione dell’esperienza di viaggio verso e da eventi.
-            </p>
-            <p>
-              La versione dell’app a cui si riferisce questa informativa
-              utilizza principalmente dati conservati localmente sul
-              dispositivo e alcune funzionalità del sistema operativo e di
-              servizi esterni attivate dall’utente.
-            </p>
+              <p>{"Questa informativa descrive, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 («GDPR»), come l'applicazione HELEKH per Android tratta i dati personali, a partire dalla versione 0.1.3."}</p>
+              <p>{"HELEKH è un'applicazione dedicata alla pianificazione e alla gestione del viaggio da e verso gli eventi. La maggior parte dei dati resta sul dispositivo. Per cercare luoghi e percorsi l'app comunica con un servizio di viaggio, come descritto di seguito."}</p>
           </div>
         </header>
 
         <div className="mt-20 space-y-14 sm:mt-24 sm:space-y-16">
-          <section className={sectionClass} aria-labelledby="titolare-contatti">
-            <h2 id="titolare-contatti" className={headingClass}>
-              Titolare e contatti
+          <section className={sectionClass} aria-labelledby="sezione-1">
+            <h2 id="sezione-1" className={headingClass}>
+              {"Titolare del trattamento e contatti"}
             </h2>
             <div className={copyClass}>
-              <p>
-                Per informazioni relative alla privacy o al trattamento dei
-                dati nell’app HELEKH è possibile contattare:
-              </p>
-              <address className="not-italic text-revealue-ivory">
-                <p>REVEALUE</p>
-                <p>
-                  Email: {" "}
-                  <a className={linkClass} href="mailto:privacy@revealue.it">
-                    privacy@revealue.it
-                  </a>
-                </p>
-              </address>
+              <p>{"Titolare del trattamento è "}<strong className="text-revealue-ivory">{"Giacinto Decataldo"}</strong>{", persona fisica."}</p>
+              <p>{"«HELEKH» e «REVEALUE» sono denominazioni di progetti: non sono società costituite."}</p>
+              <p>{"Email per ogni richiesta relativa alla privacy: "}<a className={linkClass} href="mailto:giacinto@moovento.it">{"giacinto@moovento.it"}</a></p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="dati-trattati">
-            <h2 id="dati-trattati" className={headingClass}>
-              Dati trattati dall’app
+          <section className={sectionClass} aria-labelledby="sezione-2">
+            <h2 id="sezione-2" className={headingClass}>
+              {"Dati che restano sul dispositivo"}
             </h2>
             <div className={copyClass}>
-              <p>
-                A seconda delle funzionalità utilizzate, HELEKH può trattare
-                sul dispositivo informazioni relative a:
-              </p>
-              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper">
-                <li>eventi salvati;</li>
-                <li>luoghi associati agli eventi;</li>
-                <li>origine e destinazione dei viaggi;</li>
-                <li>piani e preferenze di viaggio;</li>
-                <li>luoghi salvati, come casa o lavoro;</li>
-                <li>informazioni relative all’accesso agli eventi;</li>
-                <li>biglietti o documenti selezionati dall’utente;</li>
-                <li>riferimenti e collegamenti salvati;</li>
-                <li>promemoria;</li>
-                <li>informazioni relative al parcheggio del veicolo;</li>
-                <li>
-                  informazioni e cronologia relative alle scelte di mobilità;
-                </li>
-                <li>dati necessari alla memoria dell’esperienza dell’evento.</li>
-              </ul>
-              <p>
-                Queste informazioni sono utilizzate per fornire le
-                funzionalità dell’app e sono conservate nell’area privata
-                dell’applicazione sul dispositivo, salvo i casi descritti
-                nelle sezioni successive.
-              </p>
+              <p>{"A seconda delle funzioni utilizzate, l'app conserva nella propria area privata:"}</p>
+              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper"><li>{"eventi salvati e luoghi associati;"}</li><li>{"origine, destinazione, piani e preferenze di viaggio;"}</li><li>{"luoghi salvati, come casa o lavoro;"}</li><li>{"informazioni sull'accesso agli eventi, biglietti e documenti scelti dall'utente;"}</li><li>{"riferimenti, collegamenti, note e promemoria;"}</li><li>{"posizione del veicolo parcheggiato;"}</li><li>{"informazioni e cronologia sulle scelte di mobilità e sulla memoria dell'evento."}</li></ul>
+              <p>{"Questi dati non vengono inviati al titolare, salvo quanto indicato nella sezione 4. Il backup automatico di Android è disattivato per l'app."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"Posizione del dispositivo"}</h3>
+              <p>{"L'app può chiedere la posizione solo per funzioni attivate dall'utente:"}</p>
+              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper"><li><strong className="text-revealue-ivory">{"posizione approssimativa"}</strong>{", rilevata in un singolo momento, per valutare la vicinanza al luogo di un evento. La posizione grezza non viene conservata; possono essere conservati valori derivati, come distanza, accuratezza e momento della rilevazione;"}</li><li><strong className="text-revealue-ivory">{"posizione precisa"}</strong>{", quando l'utente sceglie di salvare dove ha parcheggiato. Le coordinate sono conservate sul dispositivo."}</li></ul>
+              <p>{"La posizione rilevata dal dispositivo non viene inviata al servizio di viaggio. L'app non monitora gli spostamenti e non chiede l'accesso alla posizione in background. La rilevazione utilizza i servizi di localizzazione del dispositivo, compresi i servizi Google Play sui dispositivi compatibili, soggetti alle relative informative."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"Health Connect"}</h3>
+              <p>{"Con l'autorizzazione dell'utente, l'app può leggere da Health Connect i dati aggregati sui passi necessari alla funzione richiesta. La lettura e l'elaborazione avvengono sul dispositivo. L'app non conserva i record sanitari grezzi e non trasmette i dati di Health Connect al servizio di viaggio né ad altri destinatari. L'autorizzazione può essere revocata in qualsiasi momento dalle impostazioni."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"Biglietti, documenti, calendari e contenuti condivisi"}</h3>
+              <p>{"L'utente può scegliere o condividere con l'app biglietti, documenti, file di calendario o testi relativi a un evento. Vengono letti sul dispositivo; i file salvati restano nell'area privata dell'app. L'app non accede agli altri file."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="localizzazione">
-            <h2 id="localizzazione" className={headingClass}>
-              Localizzazione
+          <section className={sectionClass} aria-labelledby="sezione-3">
+            <h2 id="sezione-3" className={headingClass}>
+              {"Applicazioni di mappe e collegamenti esterni"}
             </h2>
             <div className={copyClass}>
-              <p>
-                HELEKH può richiedere l’accesso alla posizione del dispositivo
-                per funzionalità specifiche e attivate dall’utente.
-              </p>
-
-              <h3 className="pt-3 text-lg font-medium text-revealue-ivory sm:text-xl">
-                Posizione approssimativa
-              </h3>
-              <p>
-                L’app può utilizzare una posizione approssimativa, su richiesta
-                dell’utente, per valutare la prossimità rispetto al luogo di un
-                evento.
-              </p>
-              <p>
-                La posizione viene richiesta in modo puntuale e non viene
-                utilizzata per un monitoraggio continuo o in background.
-              </p>
-              <p>
-                I dati grezzi della posizione utilizzati per questa funzione
-                non vengono conservati dall’app; possono essere conservati
-                valori derivati necessari alla funzionalità, come distanza,
-                accuratezza e momento della rilevazione.
-              </p>
-
-              <h3 className="pt-3 text-lg font-medium text-revealue-ivory sm:text-xl">
-                Posizione precisa
-              </h3>
-              <p>
-                L’app può utilizzare la posizione precisa quando l’utente
-                sceglie esplicitamente di salvare la posizione del veicolo
-                parcheggiato.
-              </p>
-              <p>
-                In questo caso le coordinate possono essere conservate
-                localmente sul dispositivo per consentire all’utente di
-                ritrovare il veicolo.
-              </p>
-              <p>
-                HELEKH non utilizza la posizione per monitorare continuativamente
-                gli spostamenti dell’utente e non richiede accesso alla
-                posizione in background.
-              </p>
-              <p>
-                L’accesso alla posizione utilizza i servizi di localizzazione
-                disponibili sul dispositivo, inclusi i servizi Google Play sui
-                dispositivi compatibili. Il trattamento effettuato da tali
-                servizi è soggetto alle impostazioni del dispositivo e alle
-                informative applicabili del relativo fornitore.
-              </p>
+              <p>{"Su azione esplicita dell'utente, l'app può aprire un'applicazione di mappe, come Google Maps, trasferendole le informazioni necessarie (nome o indirizzo, coordinate, anche del veicolo parcheggiato, modalità di viaggio), oppure aprire un collegamento web nel browser. Il trattamento successivo è regolato dall'informativa del servizio scelto."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="mappe">
-            <h2 id="mappe" className={headingClass}>
-              Google Maps e applicazioni di mappe
+          <section className={sectionClass} aria-labelledby="sezione-4">
+            <h2 id="sezione-4" className={headingClass}>
+              {"Dati trasmessi per i servizi di rete"}
             </h2>
             <div className={copyClass}>
-              <p>
-                Alcune funzioni consentono all’utente di aprire volontariamente
-                un’applicazione di mappe esterna per ottenere indicazioni
-                stradali.
-              </p>
-              <p>
-                Quando l’utente attiva una di queste funzioni, HELEKH può
-                trasferire all’applicazione esterna le informazioni necessarie
-                a rappresentare la destinazione, ad esempio:
-              </p>
-              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper">
-                <li>nome o indirizzo di un luogo;</li>
-                <li>coordinate della destinazione;</li>
-                <li>
-                  coordinate precedentemente salvate del veicolo parcheggiato;
-                </li>
-                <li>modalità di viaggio richiesta.</li>
-              </ul>
-              <p>
-                Il trasferimento avviene soltanto in seguito a un’azione
-                esplicita dell’utente.
-              </p>
-              <p>
-                Il successivo trattamento dei dati è regolato dalle condizioni
-                e dall’informativa privacy del servizio di mappe utilizzato.
-              </p>
+              <p>{"Il servizio di viaggio risponde all'indirizzo "}<code>{"api.revealue.it"}</code>{", è gestito dal titolare ed è ospitato su Oracle Cloud Infrastructure nella regione "}<strong className="text-revealue-ivory">{"Italy Northwest (Milano), "}<code>{"eu-milan-1"}</code></strong>{". Le comunicazioni avvengono su connessione cifrata (HTTPS)."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"4.1 Cosa viene trasmesso, e quando"}</h3>
+              <div className="overflow-x-auto"><table className="w-full border-collapse text-left text-sm leading-7"><thead><tr><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Funzione"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Dati trasmessi"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Quando"}</th></tr></thead><tbody><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Ricerca di un luogo"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"il testo digitato"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"su richiesta dell'utente"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Percorsi di andata e ritorno"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"testo e, se confermato, indirizzo e coordinate di partenza o destinazione; nome ed eventualmente coordinate del luogo dell'evento; date e orari di arrivo o partenza"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"su richiesta dell'utente"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Proposte con parcheggio"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"partenza, parcheggio e destinazione indicati dall'utente, con l'orario di riferimento"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"su richiesta dell'utente"}</td></tr></tbody></table></div>
+              <p>{"Con ogni comunicazione il server riceve inoltre l'indirizzo IP del dispositivo e informazioni tecniche sul programma che effettua la richiesta."}</p>
+              <p>{"Il nome dell'evento, i biglietti, i documenti, le note, i promemoria, la posizione rilevata dal dispositivo e i dati di Health Connect non vengono inviati. I limiti scelti su cammino e cambi sono applicati dall'app."}</p>
+              <p>{"Un indirizzo o delle coordinate possono riferirsi alla casa o ad altri luoghi della persona: l'utente decide cosa inserire."}</p>
+              <p>{"Questa versione non richiede previsioni meteo."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"4.2 Sessione senza account"}</h3>
+              <p>{"HELEKH non richiede un account. Per usare la ricerca di luoghi e percorsi, l'app genera un identificativo casuale dell'installazione, lo conserva nella propria area privata e lo invia al servizio, che rilascia una sessione temporanea. Il bearer della sessione resta solo nella memoria dell'app. L'identificativo non è un identificatore pubblicitario e non è associato a nome, email o numero di telefono; resta tuttavia un dato che distingue un'installazione. Non viene scritto nei registri applicativi."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"4.3 Firebase App Check"}</h3>
+              <p>{"L'app include Google Firebase App Check con il fornitore Play Integrity. In questa versione il componente viene soltanto predisposto all'avvio: l'app non richiede attestazioni, non allega token alle richieste e il servizio di viaggio non li verifica. "}<strong className="text-revealue-ivory">{"Non offre quindi, al momento, alcuna protezione"}</strong>{", e l'app non invia a Google dati per attestare il dispositivo. Se App Check verrà attivato, questa informativa sarà aggiornata prima."}</p>
+              <h3 className="pt-4 text-lg font-medium text-revealue-ivory">{"4.4 Registri tecnici e conservazione"}</h3>
+              <div className="overflow-x-auto"><table className="w-full border-collapse text-left text-sm leading-7"><thead><tr><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Dato"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Contenuto"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Conservazione"}</th></tr></thead><tbody><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Registro del server web"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"indirizzo IP, data e ora, indirizzo della richiesta, esito, dimensione della risposta, provenienza e programma dichiarati; non il corpo delle richieste"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"rotazione giornaliera con dieci archivi: circa undici giorni"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Registro degli errori del server web"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"indirizzo IP, indirizzo richiesto e contesto tecnico dell'errore"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"come sopra"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Registro del servizio di viaggio"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"data e ora, identificativo casuale della richiesta, tipo di operazione, esito, durata; non testo cercato, coordinate o indirizzo IP"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"al massimo 14 giorni (rotazione giornaliera)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Registro del motore dei percorsi"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"messaggi tecnici di funzionamento; gli avvisi che riportavano le coordinate di un punto richiesto sono disattivati"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"al massimo 14 giorni (rotazione giornaliera)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Testo e coordinate inviati per ricerche e percorsi"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"usati per rispondere alla richiesta"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"non vengono archiviati né scritti nei registri del servizio di viaggio e del motore dei percorsi"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Contatori di utilizzo e limiti di frequenza"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"conteggi per periodo, senza il contenuto delle richieste"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"i limiti ordinari restano in memoria; i contatori di quota restano sul server"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Identificativo dell'installazione"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"sul dispositivo"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"fino alla cancellazione dei dati dell'app o alla disinstallazione"}</td></tr></tbody></table></div>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="collegamenti-esterni">
-            <h2 id="collegamenti-esterni" className={headingClass}>
-              Collegamenti esterni
+          <section className={sectionClass} aria-labelledby="sezione-5">
+            <h2 id="sezione-5" className={headingClass}>
+              {"Finalità, basi giuridiche e natura del conferimento"}
             </h2>
             <div className={copyClass}>
-              <p>
-                HELEKH può consentire all’utente di aprire collegamenti web
-                associati a un evento o salvati nell’app.
-              </p>
-              <p>
-                L’apertura avviene attraverso il browser o un’altra
-                applicazione scelta dal dispositivo ed è avviata esplicitamente
-                dall’utente.
-              </p>
-              <p>
-                Il trattamento effettuato dal sito o servizio esterno è
-                regolato dalla relativa informativa privacy.
-              </p>
+              <div className="overflow-x-auto"><table className="w-full border-collapse text-left text-sm leading-7"><thead><tr><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Finalità"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Dati"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Base giuridica"}</th></tr></thead><tbody><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Fornire le funzioni dell'app sul dispositivo"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"dati della sezione 2"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"esecuzione del servizio richiesto dall'utente (art. 6.1.b)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Leggere i passi da Health Connect"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"passi"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"consenso esplicito (artt. 6.1.a e 9.2.a), revocabile"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Cercare luoghi e percorsi, rilasciare la sessione senza account, mostrare mappe"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"dati dei punti 4.1, 4.2 e sezione 6"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"esecuzione del servizio richiesto dall'utente (art. 6.1.b)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Sicurezza: limiti di frequenza, prevenzione degli abusi, protezione dell'infrastruttura"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"indirizzo IP, identificativo dell'installazione, registri"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"legittimo interesse del titolare a proteggere il servizio (art. 6.1.f)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Diagnostica: individuare e correggere guasti"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"registri tecnici"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"legittimo interesse del titolare a mantenere funzionante il servizio (art. 6.1.f)"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Rispondere a richieste e diritti"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"dati inviati per email"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"obbligo di legge (art. 6.1.c) per l'esercizio dei diritti; legittimo interesse a rispondere per le altre richieste"}</td></tr></tbody></table></div>
+              <p>{"Fornire i dati è facoltativo. Senza i dati di una ricerca, la ricerca non può essere eseguita; il viaggio può comunque essere pianificato manualmente. Il titolare non utilizza i dati per pubblicità, profilazione o decisioni automatizzate che producano effetti sull'utente."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="health-connect">
-            <h2 id="health-connect" className={headingClass}>
-              Health Connect
+          <section className={sectionClass} aria-labelledby="sezione-6">
+            <h2 id="sezione-6" className={headingClass}>
+              {"Destinatari e fornitori"}
             </h2>
             <div className={copyClass}>
-              <p>
-                HELEKH può utilizzare, quando l’utente concede l’autorizzazione,
-                dati relativi ai passi disponibili tramite Health Connect.
-              </p>
-              <p>
-                L’app utilizza esclusivamente dati aggregati necessari alla
-                funzionalità richiesta.
-              </p>
-              <p>
-                HELEKH non conserva nell’archivio dell’app i record sanitari
-                grezzi letti tramite Health Connect e non li trasmette a server
-                gestiti da REVEALUE nella versione dell’app cui si riferisce
-                questa informativa.
-              </p>
-              <p>
-                L’accesso ai dati Health Connect dipende dalle autorizzazioni
-                concesse dall’utente e può essere modificato o revocato
-                attraverso le impostazioni del dispositivo.
-              </p>
+              <div className="overflow-x-auto"><table className="w-full border-collapse text-left text-sm leading-7"><thead><tr><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Soggetto"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Cosa riceve"}</th><th className="border-b border-revealue-mineral/30 py-2 pr-4 align-top text-revealue-ivory">{"Dove, e note"}</th></tr></thead><tbody><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Oracle Cloud Infrastructure (hosting)"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"i dati trattati sul server"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"regione di Milano, Italia"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Geoapify (KEPTAGO LTD, Cipro), ricerca dei luoghi"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"dal server del titolare, il testo cercato; vede l'indirizzo IP del server, non quello del dispositivo"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"server nell'Unione europea (Germania e Finlandia); le richieste transitano da Cloudflare, Inc. (Stati Uniti). Geoapify dichiara di conservare i dati delle richieste riuscite per non oltre 24 ore, e fino a 2 mesi in casi di sospetta attività fraudolenta. Risultati basati anche su dati OpenStreetMap"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"OpenFreeMap (Hyperknot Software Kft., Ungheria), mappe"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"direttamente dal dispositivo, quando si apre il dettaglio di un percorso con la mappa: indirizzo IP e porzioni di mappa richieste"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"consegna tramite la rete Cloudflare. OpenFreeMap dichiara che i registri ordinari non contengono l'indirizzo IP; i registri di errore, che possono contenerlo, sono cancellati dopo 7 giorni, e fino a 30 giorni in caso di incidenti di sicurezza"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"IONOS, posta elettronica"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"i messaggi inviati a giacinto@moovento.it"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"fornitore della casella"}</td></tr><tr><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"Google (distribuzione tramite Google Play, servizi di localizzazione, eventuale Google Maps)"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"quanto previsto dai rispettivi servizi"}</td><td className="border-b border-revealue-mineral/15 py-2 pr-4 align-top">{"titolare autonomo secondo le proprie informative"}</td></tr></tbody></table></div>
+              <p>{"Informative dei fornitori: "}<a className={linkClass} href="https://www.geoapify.com/privacy-policy">{"Geoapify"}</a>{", "}<a className={linkClass} href="https://openfreemap.org/privacy/">{"OpenFreeMap"}</a>{", "}<a className={linkClass} href="https://policies.google.com/privacy">{"Google"}</a>{"."}</p>
+              <p>{"I dati possono inoltre essere comunicati alle autorità quando la legge lo richiede. Non vengono venduti."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="biglietti-documenti">
-            <h2 id="biglietti-documenti" className={headingClass}>
-              Biglietti e documenti
+          <section className={sectionClass} aria-labelledby="sezione-7">
+            <h2 id="sezione-7" className={headingClass}>
+              {"Trasferimenti fuori dallo Spazio economico europeo"}
             </h2>
             <div className={copyClass}>
-              <p>
-                L’utente può selezionare volontariamente immagini o documenti
-                relativi all’accesso a un evento tramite il selettore documenti
-                del sistema operativo.
-              </p>
-              <p>
-                I file selezionati vengono conservati nell’area privata
-                dell’applicazione sul dispositivo.
-              </p>
-              <p>
-                HELEKH non accede indiscriminatamente ai file presenti sul
-                dispositivo.
-              </p>
+              <p>{"Il server del servizio di viaggio si trova in Italia. Alcuni fornitori possono però trattare dati fuori dallo Spazio economico europeo:"}</p>
+              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper"><li><strong className="text-revealue-ivory">{"Cloudflare"}</strong>{", usata da Geoapify e da OpenFreeMap, ha sede negli Stati Uniti. Cloudflare dichiara di basare i trasferimenti verso gli Stati Uniti sul Data Privacy Framework UE-USA e, in subordine, sulle clausole contrattuali tipo;"}</li><li><strong className="text-revealue-ivory">{"Oracle"}</strong>{" conserva i dati nella regione scelta (Milano). Può accedervi anche da altri paesi quando è necessario per erogare il servizio, per esempio assistenza, gestione degli incidenti o recupero; in tal caso i trasferimenti sono soggetti alle garanzie dell'allegato sui trasferimenti del suo accordo sul trattamento dei dati (versione 14 agosto 2025, punto 6);"}</li><li><strong className="text-revealue-ivory">{"Google"}</strong>{", per i servizi indicati sopra, secondo le proprie informative."}</li></ul>
+              <p>{"Per informazioni sulle garanzie applicabili o per averne copia si può scrivere a giacinto@moovento.it."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="servizi-rete">
-            <h2 id="servizi-rete" className={headingClass}>
-              Servizi di rete
+          <section className={sectionClass} aria-labelledby="sezione-8">
+            <h2 id="sezione-8" className={headingClass}>
+              {"Fonti dei dati e licenze"}
             </h2>
             <div className={copyClass}>
-              <p>
-                Nella versione dell’app cui si riferisce questa informativa non
-                sono configurati servizi backend HELEKH o REVEALUE destinati
-                alla trasmissione dei dati dell’utente relativi agli eventi, ai
-                viaggi o alle scelte di mobilità.
-              </p>
-              <p>
-                Alcune funzionalità possono tuttavia interagire con servizi del
-                sistema operativo o servizi esterni, come descritto nelle
-                sezioni relative alla localizzazione, alle mappe e ai
-                collegamenti esterni.
-              </p>
-              <p>
-                Future versioni dell’app potrebbero introdurre servizi di rete
-                aggiuntivi. In tal caso questa informativa sarà aggiornata prima
-                dell’utilizzo di tali funzionalità.
-              </p>
+              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper"><li>{"Strade: © OpenStreetMap contributors, licenza "}<a className={linkClass} href="https://opendatacommons.org/licenses/odbl/1-0/">{"ODbL 1.0"}</a>{"."}</li><li>{"Orari del trasporto pubblico: Comune di Milano / AMAT, licenza "}<a className={linkClass} href="https://creativecommons.org/licenses/by/4.0/deed.it">{"CC BY 4.0"}</a>{", elaborati per il calcolo dei percorsi; "}<a className={linkClass} href="https://dati.comune.milano.it/dataset/ds929-orari-del-trasporto-pubblico-locale-nel-comune-di-milano-in-formato-gtfs">{"insieme di dati"}</a>{"."}</li><li>{"Database usato per i percorsi e metodo per ricostruirlo: "}<a className={linkClass} href="https://github.com/Moov3nt/helekh-otp-graph-build">{"helekh-otp-graph-build"}</a>{"."}</li><li>{"Ricerca dei luoghi: "}<a className={linkClass} href="https://www.geoapify.com/">{"Geoapify"}</a>{". Mappa: "}<a className={linkClass} href="https://openfreemap.org/">{"OpenFreeMap"}</a>{" © OpenMapTiles."}</li></ul>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="account">
-            <h2 id="account" className={headingClass}>
-              Account
+          <section className={sectionClass} aria-labelledby="sezione-9">
+            <h2 id="sezione-9" className={headingClass}>
+              {"Conservazione e cancellazione dei dati sul dispositivo"}
             </h2>
             <div className={copyClass}>
-              <p>
-                La versione dell’app cui si riferisce questa informativa non
-                richiede la creazione di un account HELEKH e non utilizza
-                credenziali personali per accedere alle funzionalità dell’app.
-              </p>
+              <p>{"I dati nell'app restano finché l'utente li elimina con le funzioni disponibili, oppure cancella i dati dell'app o la disinstalla. Non tutte le informazioni hanno un comando di cancellazione autonomo. Alcune seguono regole di conservazione legate alla funzione che le utilizza. La cancellazione dei dati dell'app elimina anche l'identificativo dell'installazione. Su alcuni dispositivi il sistema operativo o il produttore possono consentire il trasferimento dei dati tra dispositivi."}</p>
+              <p>{"Le comunicazioni relative a una richiesta sono conservate per 12 mesi dalla chiusura della richiesta, salvo che obblighi di legge o necessità documentate di tutela dei diritti ne richiedano una conservazione più lunga."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="analytics-pubblicita">
-            <h2 id="analytics-pubblicita" className={headingClass}>
-              Analytics e pubblicità
+          <section className={sectionClass} aria-labelledby="sezione-10">
+            <h2 id="sezione-10" className={headingClass}>
+              {"Diritti dell'interessato"}
             </h2>
             <div className={copyClass}>
-              <p>
-                HELEKH non integra nella versione dell’app cui si riferisce
-                questa informativa sistemi pubblicitari.
-              </p>
-              <p>
-                L’app non utilizza identificatori pubblicitari per profilare
-                l’utente.
-              </p>
+              <p>{"Nei casi previsti dal GDPR, l'interessato può chiedere:"}</p>
+              <ul className="list-disc space-y-2 pl-6 marker:text-revealue-copper"><li>{"l'accesso ai propri dati (art. 15);"}</li><li>{"la rettifica (art. 16);"}</li><li>{"la cancellazione (art. 17);"}</li><li>{"la limitazione del trattamento (art. 18);"}</li><li>{"la portabilità dei dati (art. 20);"}</li><li>{"di "}<strong className="text-revealue-ivory">{"opporsi"}</strong>{", per motivi legati alla propria situazione particolare, ai trattamenti basati sul legittimo interesse (art. 21);"}</li><li>{"di revocare il consenso, senza effetto sui trattamenti già svolti (art. 7.3)."}</li></ul>
+              <p>{"Le richieste vanno inviate a giacinto@moovento.it. Il titolare risponde entro un mese, prorogabile nei casi previsti dall'art. 12. Poiché non esistono account, i dati sul server non sono collegati all'identità: per individuarli possono servire informazioni aggiuntive, come l'indirizzo IP utilizzato e il periodo (art. 11). I dati conservati solo sul dispositivo sono sotto il controllo diretto dell'utente."}</p>
+              <p>{"L'interessato ha inoltre il diritto di proporre reclamo al "}<strong className="text-revealue-ivory">{"Garante per la protezione dei dati personali"}</strong>{" (Piazza Venezia 11, 00187 Roma), secondo le modalità indicate su "}<a className={linkClass} href="https://www.garanteprivacy.it/i-miei-diritti">{"garanteprivacy.it"}</a>{", oppure all'autorità di controllo del proprio Stato di residenza, e di ricorrere all'autorità giudiziaria."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="conservazione-cancellazione">
-            <h2 id="conservazione-cancellazione" className={headingClass}>
-              Conservazione e cancellazione
+          <section className={sectionClass} aria-labelledby="sezione-11">
+            <h2 id="sezione-11" className={headingClass}>
+              {"Sicurezza"}
             </h2>
             <div className={copyClass}>
-              <p>
-                I dati memorizzati dall’app rimangono generalmente sul
-                dispositivo fino a quando vengono eliminati attraverso le
-                funzioni disponibili nell’app, vengono rimossi i relativi
-                contenuti oppure l’applicazione o i suoi dati vengono eliminati
-                dal dispositivo.
-              </p>
-              <p>
-                Alcune informazioni possono avere regole di conservazione
-                legate alla funzione che le utilizza.
-              </p>
-              <p>
-                Non tutte le informazioni conservate localmente dispongono,
-                nella versione attuale, di un comando autonomo di cancellazione
-                all’interno dell’app.
-              </p>
-              <p>
-                La disinstallazione dell’app o la cancellazione dei relativi
-                dati attraverso le impostazioni del dispositivo elimina
-                normalmente i dati conservati nell’area privata
-                dell’applicazione.
-              </p>
-              <p>
-                Su alcuni dispositivi e versioni di Android, meccanismi gestiti
-                dal sistema operativo o dal produttore possono consentire la
-                migrazione di dati tra dispositivi.
-              </p>
+              <p>{"I dati sul dispositivo si trovano nell'area privata dell'app, protetta dal sistema operativo. Le comunicazioni con il servizio di viaggio sono cifrate; il motore di calcolo dei percorsi non è esposto direttamente su Internet. Nessun sistema può garantire una sicurezza assoluta."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="sicurezza">
-            <h2 id="sicurezza" className={headingClass}>
-              Sicurezza
+          <section className={sectionClass} aria-labelledby="sezione-12">
+            <h2 id="sezione-12" className={headingClass}>
+              {"Account, analisi e pubblicità"}
             </h2>
             <div className={copyClass}>
-              <p>
-                HELEKH utilizza le protezioni fornite dal sistema operativo
-                Android per l’area privata dell’applicazione.
-              </p>
-              <p>
-                Le comunicazioni verso servizi esterni, quando previste,
-                utilizzano i meccanismi di sicurezza messi a disposizione dalla
-                piattaforma e dai servizi interessati.
-              </p>
-              <p>
-                Nessun sistema informatico può tuttavia garantire una sicurezza
-                assoluta.
-              </p>
+              <p>{"L'app non richiede account né credenziali personali. Non integra pubblicità, strumenti di analisi dell'utilizzo o di segnalazione dei crash, e non usa identificatori pubblicitari."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="autorizzazioni">
-            <h2 id="autorizzazioni" className={headingClass}>
-              Autorizzazioni
+          <section className={sectionClass} aria-labelledby="sezione-13">
+            <h2 id="sezione-13" className={headingClass}>
+              {"Minori"}
             </h2>
             <div className={copyClass}>
-              <p>
-                L’utente mantiene il controllo sulle autorizzazioni concesse
-                all’app attraverso le impostazioni Android.
-              </p>
-              <p>
-                La revoca di un’autorizzazione può rendere indisponibili le
-                funzionalità che dipendono da essa senza impedire
-                necessariamente l’utilizzo delle altre funzioni di HELEKH.
-              </p>
+              <p>{"HELEKH non è progettata specificamente per bambini."}</p>
             </div>
           </section>
 
-          <section className={sectionClass} aria-labelledby="minori">
-            <h2 id="minori" className={headingClass}>
-              Minori
+          <section className={sectionClass} aria-labelledby="sezione-14">
+            <h2 id="sezione-14" className={headingClass}>
+              {"Modifiche"}
             </h2>
             <div className={copyClass}>
-              <p>HELEKH non è progettata specificamente per bambini.</p>
-              <p>
-                L’utilizzo dell’app e delle funzionalità relative alla posizione
-                e ai servizi esterni deve avvenire nel rispetto delle condizioni
-                applicabili e delle impostazioni del dispositivo.
-              </p>
-            </div>
-          </section>
-
-          <section className={sectionClass} aria-labelledby="modifiche-informativa">
-            <h2 id="modifiche-informativa" className={headingClass}>
-              Modifiche alla presente informativa
-            </h2>
-            <div className={copyClass}>
-              <p>
-                La presente informativa può essere aggiornata quando cambiano
-                le funzionalità dell’app, i servizi utilizzati o le modalità di
-                trattamento dei dati.
-              </p>
-              <p>
-                La data dell’ultimo aggiornamento riportata all’inizio della
-                pagina identifica la versione corrente dell’informativa.
-              </p>
-            </div>
-          </section>
-
-          <section className={sectionClass} aria-labelledby="contatti">
-            <h2 id="contatti" className={headingClass}>
-              Contatti
-            </h2>
-            <div className={copyClass}>
-              <p>Per richieste o chiarimenti relativi alla presente informativa:</p>
-              <p>
-                <a className={linkClass} href="mailto:privacy@revealue.it">
-                  privacy@revealue.it
-                </a>
-              </p>
+              <p>{"Questa informativa può essere aggiornata quando cambiano le funzioni, i fornitori o i trattamenti. La data iniziale identifica la versione corrente. Un nuovo servizio di rete viene descritto qui prima di essere utilizzato."}</p>
             </div>
           </section>
         </div>
